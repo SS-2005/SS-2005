@@ -175,6 +175,6 @@ MobileNetV2-based image classification application that identifies 120 dog breed
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
 
-<sub>Building real AI systems, not just notebooks.</sub>
+<sub>Sahil Shaikh (SS-2005)</sub>
 
 </div>
