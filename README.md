@@ -50,6 +50,8 @@
 
 </div>
 
+<br>
+
 **AI / ML:** Scikit-learn, PyTorch, TensorFlow, Keras, OpenCV, NumPy, Pandas
 
 **Generative AI:** LLMs, LangChain, LangGraph, RAG, Ollama, Hugging Face, Sentence Transformers
@@ -114,20 +116,22 @@ MobileNetV2-based image classification application that identifies 120 dog breed
 
 ## Experience & Programmes
 
-**AI Developer Intern — Banao Technologies**  
-Jan 2026 – Jul 2026 | Remote
 
-Worked on AI-powered application development, including a 3D conversational avatar feature integrating LLM responses, speech synthesis and facial animation.
+### 1. **Machine Learning Intern — Orinson Technology Pvt. Ltd.**  
+- Dec 2024 – Jan 2025 | Remote
 
-**Machine Learning Intern — Orinson Technology Pvt. Ltd.**  
-Dec 2024 – Jan 2025 | Remote
+- Contributed to machine-learning workflows involving Python, data preprocessing and model development.
 
-Contributed to machine-learning workflows involving Python, data preprocessing and model development.
 
-**UrFU Summer University 2026 — IT & AI Track**  
-6–19 July 2026 | Yekaterinburg, Russia
+### 2. **AI Developer Intern — Banao Technologies**  
+- Jan 2026 – Jul 2026 | Remote
 
-Completed the international summer programme and its associated project, with programme-completion and project-completion certificates.
+- Worked on AI-powered application development, including a 3D conversational avatar feature integrating LLM responses, speech synthesis and facial animation.
+
+### 3. **UrFU Summer University 2026 — IT & AI Track**  
+- 6–19 July 2026 | Yekaterinburg, Russia
+
+- Completed the international summer programme and its associated project, with programme-completion and project-completion certificates.
 
 ---
 
